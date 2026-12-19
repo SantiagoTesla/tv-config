@@ -5,7 +5,6 @@
     { "name": "非凡资源(直连备用)", "url": "http://ffzy.tv/api.php/provide/vod", "isAdult": false },
     { "name": "光速资源",   "url": "https://api.guangsuapi.com/api.php/provide/vod", "isAdult": false },
     { "name": "360资源",    "url": "https://360zy.com/api.php/provide/vod", "isAdult": false },
-    { "name": "百度资源",   "url": "https://api.apibdzy.com/api.php/provide/vod", "isAdult": false },
     { "name": "金鹰资源",   "url": "https://jyzyapi.com/api.php/provide/vod", "isAdult": false },
     { "name": "优酷资源",   "url": "https://api.ukuapi88.com/api.php/provide/vod", "isAdult": false }
   ],
